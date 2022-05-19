@@ -1,0 +1,33 @@
+**MEMBER 1**
+
+NAME     :- SHRIDHAR SHETTI
+USN      :- 01FE21BCS236
+PH NO    :- 9481822433
+EMAIL ID :- 01fe21bcs236@kletech.ac.in
+
+***
+
+**MEMBER 2**
+
+NAME     :- DEVAKI U ASANGI
+USN      :- 01FE21BEE096
+PH NO    :- 9019747429
+EMAIL ID :- 01fe21bee096@kletech.ac.in
+
+***
+
+**MEMBER 3**
+
+NAME     :- TARUN DIVATAGI
+USN      :- 01FE21BEC196
+PH NO    :- 9845227782
+EMAIL ID :- 01fe21bec196@kletech.ac.in
+
+***
+
+**MEMBER 4**
+ 
+NAME     :- MEGHANA HUNGUND
+USN      :- 01FE21BEC213
+PH NO    :- 8884203995
+EMAIL ID :- 01fe21bec213@kletech.ac.in
