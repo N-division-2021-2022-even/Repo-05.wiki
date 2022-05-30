@@ -20,6 +20,6 @@
 2. HANDLING UNIT
 3. INDICATION UNIT 
 
-## 3.3 INTERACTION DETAILS
+## 3.6 INTERACTION DETAILS
 
 ![Screenshot (20)](https://user-images.githubusercontent.com/105010596/170885418-2a03c1fa-2454-49e1-810e-9aee16caa8f9.png)
