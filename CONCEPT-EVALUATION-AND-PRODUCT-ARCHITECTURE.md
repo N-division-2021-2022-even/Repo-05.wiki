@@ -4,7 +4,7 @@
 
 ## 3.2 JUSTIFICATION
 
-![Screenshot (17)](https://user-images.githubusercontent.com/105010596/170852935-05974406-5cae-4a8c-91d6-48390aa95333.png)
+![Screenshot (21)](https://user-images.githubusercontent.com/105010596/170916946-50de9290-22a4-4cd5-a881-70afd4700ccc.png)
 
 ## 3.3 INTERACTION DETAILS
 
