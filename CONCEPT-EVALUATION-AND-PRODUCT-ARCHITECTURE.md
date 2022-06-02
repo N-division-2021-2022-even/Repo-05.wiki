@@ -1,6 +1,6 @@
 ## 3.1 PUGH CHART
 
-![Screenshot (22)](https://user-images.githubusercontent.com/105010596/171594150-95ecca7d-4a05-496b-8dc4-9c9052665079.png)
+![Screenshot (27)](https://user-images.githubusercontent.com/105010596/171609507-9ff1996b-d243-4b60-b1d3-15a73dcee902.png)
 
 ## 3.2 JUSTIFICATION
 
