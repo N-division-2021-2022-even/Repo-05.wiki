@@ -6,11 +6,9 @@
 
 <img width="528" alt="image" src="https://user-images.githubusercontent.com/105188966/171606309-9ae5ce98-8b54-45f3-9310-9597b470d8ef.png">
 
-
-
 ## 3.3 SELECTED DESIGN
 
-![IMG_20220530_102744__02](https://user-images.githubusercontent.com/105010596/170921108-a6375186-8790-4357-8399-4f1b1f298d73.jpg)
+![IMG_20220602_154134__01](https://user-images.githubusercontent.com/105010596/171608993-28682691-3857-4d52-9747-e792d66fee74.jpg)
 
 ## 3.4 FUNCTION CLUSTERING
 
