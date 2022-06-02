@@ -12,7 +12,7 @@
 
 ## 3.4 FUNCTION CLUSTERING
 
-![Screenshot (13)](https://user-images.githubusercontent.com/105010596/170921198-79e89433-c6ba-40a3-979b-b0c84e0adc35.png)
+![Screenshot (24)](https://user-images.githubusercontent.com/105010596/171600799-7563d9bd-3331-403a-bafa-027d8d10bcc8.png)
 
 ## 3.5 SUBSYSTEM IDENTIFIED
 
