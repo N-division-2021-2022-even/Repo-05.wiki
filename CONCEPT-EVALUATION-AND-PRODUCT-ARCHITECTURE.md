@@ -8,7 +8,7 @@
 
 ## 3.3 SELECTED DESIGN
 
-![IMG_20220602_154134__01](https://user-images.githubusercontent.com/105010596/171608993-28682691-3857-4d52-9747-e792d66fee74.jpg)
+![IMG_20220602_154134__01](https://user-images.githubusercontent.com/105010596/171610234-c9155ad7-274e-47a1-b90a-4916a4609190.jpg)
 
 ## 3.4 FUNCTION CLUSTERING
 
