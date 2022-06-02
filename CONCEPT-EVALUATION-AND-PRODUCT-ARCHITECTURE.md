@@ -4,7 +4,7 @@
 
 ## 3.2 JUSTIFICATION
 
-![Screenshot (21)](https://user-images.githubusercontent.com/105010596/170916946-50de9290-22a4-4cd5-a881-70afd4700ccc.png)
+<img width="527" alt="image" src="https://user-images.githubusercontent.com/105188966/171602853-a9c3d98d-673f-4a48-9be6-b831773a9906.png">
 
 ## 3.3 SELECTED DESIGN
 
