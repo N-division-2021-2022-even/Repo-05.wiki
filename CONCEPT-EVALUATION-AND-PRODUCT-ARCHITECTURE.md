@@ -19,7 +19,8 @@
 1. SENSING UNIT
 2. HANDLING UNIT
 3. INDICATION UNIT 
+4. MOVING UNIT
 
 ## 3.6 INTERACTION DETAILS
 
-![Screenshot (20)](https://user-images.githubusercontent.com/105010596/170885418-2a03c1fa-2454-49e1-810e-9aee16caa8f9.png)
+![Screenshot (25)](https://user-images.githubusercontent.com/105010596/171602315-b38083cf-9c60-4309-800f-e103097df700.png)
